@@ -24,7 +24,7 @@ permalink: /Contributing/
 
 
 <section id="contributed" class="anchor-offset">
-## Contributed Talks
+### Contributed Talks
 
 Illinois Institute of Technology (Illinois Tech) is committed to creating and maintaining a community dedicated to the advancement, application, and transmission of knowledge and creative endeavors through academic excellence, where all individuals who participate in University programs and activities can work and learn together in an atmosphere free of harassment, exploitation, or intimidation.
 
