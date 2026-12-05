@@ -19,7 +19,7 @@ permalink: /Contributing/
 
 <section id="sessions" class="anchor-offset">
 
-<br> <br> <br> 
+<br> <br> 
 ### Special Sessions
 
 Please, submit proposals for special sessions by **January 31, 2027 to 
