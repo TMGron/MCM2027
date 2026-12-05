@@ -11,7 +11,7 @@ permalink: /dates/
 <br> 
 
 
-*       Special Sessions: submission to . Deadline January 31, 2027.
+*       Special Sessions: submission to [infomcm27@fim.uni-passau.de](mailto:infomcm27@fim.uni-passau.de). Deadline January 31, 2027.
 
 
 
