@@ -5,8 +5,6 @@ excerpt: "MCM 2027 -- Contributing."
 sitemap: false
 permalink: /Contributing/
 ---
-TBD
-
 
 <span style="display:none">.</span>
 <nav class="section-nav">
@@ -16,8 +14,8 @@ TBD
    </ul>
 </nav>
 
-<section id="emergency" class="anchor-offset">
-## Emergency Contacts, Services on Campus, and Hospitals
+<section id="sessions" class="anchor-offset">
+## Special Sessions
 
  - **Emergency:** Call 911 for police, fire, or medical emergencies
 - **[Illinois Tech Public Safety](https://www.iit.edu/public-safety):** (312) 808-6363 and see also [this handout]({{ site.baseurl }}/downloads/IIT-Safety_Support Resources_2025.pdf)
