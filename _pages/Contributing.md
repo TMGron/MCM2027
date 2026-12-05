@@ -6,7 +6,7 @@ sitemap: false
 permalink: /Contributing/
 ---
 
-## Contributing 
+# Contributing 
 
 
 <span style="display:none">.</span>
