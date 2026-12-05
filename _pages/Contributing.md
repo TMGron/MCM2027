@@ -17,10 +17,17 @@ permalink: /Contributing/
 <section id="sessions" class="anchor-offset">
 ### Special Sessions
 
- - **Emergency:** Call 911 for police, fire, or medical emergencies
-- **[Illinois Tech Public Safety](https://www.iit.edu/public-safety):** (312) 808-6363 and see also [this handout]({{ site.baseurl }}/downloads/IIT-Safety_Support Resources_2025.pdf)
-- **Nearest Hospital:** Insight Hospital and Medical Center Chicago,  2525 South Michigan Avenue, Chicago, IL 60616
-- **Conference Organizers:** Come to the registration desk or email [info@mcm2025chicago.org](mailto:info@mcm2025chicago.org)
+Please, submit proposals for special sessions by **January 31, 2027 to 
+[infomcm27@fim.uni-passau.de](mailto:infomcm27@fim.uni-passau.de)**.
+
+A special session may have 1-3 organizers and consist of several parts. 
+Each part should comprise 3-4 talks (30 minutes each including discussion). 
+The submission should contain the following information:
+
+*       Organizers: name, affiliation, email
+*       Title of special session
+*       Short summary of the content of the session
+*       Speakers: part no., name, affiliation, email
 
 
 <section id="contributed" class="anchor-offset">
