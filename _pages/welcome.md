@@ -91,7 +91,7 @@ MCM 2027 will include active topics of research in Monte Carlo methods---those w
 ### Tutorials
 
 * Ujué Etayo, CUNEF Universidad: Discrepancy on Manifolds: Uniformity, Randomness, and Numerical Integration
-* Kateryna Pozharska, TU Chemnitz: Function recovery: algorithms, sampling strategies and optimality
+* Kateryna Pozharska, U Bonn: Function recovery: algorithms, sampling strategies and optimality
 
 <section id="organizers" class="anchor-offset">
 ### Organizers
